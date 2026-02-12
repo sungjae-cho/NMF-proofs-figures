@@ -1,0 +1,2194 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%LanguageLevel: 3
+%%Title: fig-3-convexity-GKLD.eps
+%%Creator: Matplotlib v3.8.4, https://matplotlib.org/
+%%CreationDate: Wed Feb 11 19:52:05 2026
+%%Orientation: portrait
+%%BoundingBox: 0 0 576 152
+%%HiResBoundingBox: 0.000000 0.000000 576.000000 151.200000
+%%EndComments
+%%BeginProlog
+/mpldict 10 dict def
+mpldict begin
+/_d { bind def } bind def
+/m { moveto } _d
+/l { lineto } _d
+/r { rlineto } _d
+/c { curveto } _d
+/cl { closepath } _d
+/ce { closepath eofill } _d
+/sc { setcachedevice } _d
+%!PS-Adobe-3.0 Resource-Font
+%%Creator: Converted from TrueType to Type 3 by Matplotlib.
+10 dict begin
+/FontName /DejaVuSans def
+/PaintType 0 def
+/FontMatrix [0.00048828125 0 0 0.00048828125 0 0] def
+/FontBBox [-2090 -948 3673 2524] def
+/FontType 3 def
+/Encoding [/space /a /b /c /d /parenleft /parenright /plus /comma /zero /one /two /three /four /five /minus /equal] def
+/CharStrings 18 dict dup begin
+/.notdef 0 def
+/space{651 0 0 0 0 0 sc
+ce} _d
+/a{1255 0 123 -29 1069 1147 sc
+702 563 m
+553 563 450 546 393 512 c
+336 478 307 420 307 338 c
+307 273 328 221 371 182 c
+414 144 473 125 547 125 c
+649 125 731 161 792 233 c
+854 306 885 402 885 522 c
+885 563 l
+702 563 l
+
+1069 639 m
+1069 0 l
+885 0 l
+885 170 l
+843 102 791 52 728 19 c
+665 -13 589 -29 498 -29 c
+383 -29 292 3 224 67 c
+157 132 123 218 123 326 c
+123 452 165 547 249 611 c
+334 675 460 707 627 707 c
+885 707 l
+885 725 l
+885 810 857 875 801 921 c
+746 968 668 991 567 991 c
+503 991 441 983 380 968 c
+319 953 261 930 205 899 c
+205 1069 l
+272 1095 338 1114 401 1127 c
+464 1140 526 1147 586 1147 c
+748 1147 869 1105 949 1021 c
+1029 937 1069 810 1069 639 c
+
+ce} _d
+/b{1300 0 186 -29 1188 1556 sc
+997 559 m
+997 694 969 800 913 877 c
+858 954 781 993 684 993 c
+587 993 510 954 454 877 c
+399 800 371 694 371 559 c
+371 424 399 317 454 240 c
+510 163 587 125 684 125 c
+781 125 858 163 913 240 c
+969 317 997 424 997 559 c
+
+371 950 m
+410 1017 458 1066 517 1098 c
+576 1131 647 1147 729 1147 c
+865 1147 975 1093 1060 985 c
+1145 877 1188 735 1188 559 c
+1188 383 1145 241 1060 133 c
+975 25 865 -29 729 -29 c
+647 -29 576 -13 517 19 c
+458 52 410 101 371 168 c
+371 0 l
+186 0 l
+186 1556 l
+371 1556 l
+371 950 l
+
+ce} _d
+/c{1126 0 113 -29 999 1147 sc
+999 1077 m
+999 905 l
+947 934 895 955 842 969 c
+790 984 737 991 684 991 c
+565 991 472 953 406 877 c
+340 802 307 696 307 559 c
+307 422 340 316 406 240 c
+472 165 565 127 684 127 c
+737 127 790 134 842 148 c
+895 163 947 184 999 213 c
+999 43 l
+948 19 894 1 839 -11 c
+784 -23 726 -29 664 -29 c
+495 -29 361 24 262 130 c
+163 236 113 379 113 559 c
+113 742 163 885 263 990 c
+364 1095 501 1147 676 1147 c
+733 1147 788 1141 842 1129 c
+896 1118 948 1100 999 1077 c
+
+ce} _d
+/d{1300 0 113 -29 1114 1556 sc
+930 950 m
+930 1556 l
+1114 1556 l
+1114 0 l
+930 0 l
+930 168 l
+891 101 842 52 783 19 c
+724 -13 654 -29 571 -29 c
+436 -29 325 25 240 133 c
+155 241 113 383 113 559 c
+113 735 155 877 240 985 c
+325 1093 436 1147 571 1147 c
+654 1147 724 1131 783 1098 c
+842 1066 891 1017 930 950 c
+
+303 559 m
+303 424 331 317 386 240 c
+442 163 519 125 616 125 c
+713 125 790 163 846 240 c
+902 317 930 424 930 559 c
+930 694 902 800 846 877 c
+790 954 713 993 616 993 c
+519 993 442 954 386 877 c
+331 800 303 694 303 559 c
+
+ce} _d
+/parenleft{799 0 176 -270 635 1554 sc
+635 1554 m
+546 1401 479 1249 436 1099 c
+393 949 371 797 371 643 c
+371 489 393 336 436 185 c
+480 34 546 -117 635 -270 c
+475 -270 l
+375 -113 300 41 250 192 c
+201 343 176 494 176 643 c
+176 792 201 941 250 1092 c
+299 1243 374 1397 475 1554 c
+635 1554 l
+
+ce} _d
+/parenright{799 0 164 -270 623 1554 sc
+164 1554 m
+324 1554 l
+424 1397 499 1243 548 1092 c
+598 941 623 792 623 643 c
+623 494 598 343 548 192 c
+499 41 424 -113 324 -270 c
+164 -270 l
+253 -117 319 34 362 185 c
+406 336 428 489 428 643 c
+428 797 406 949 362 1099 c
+319 1249 253 1401 164 1554 c
+
+ce} _d
+/plus{1716 0 217 0 1499 1284 sc
+942 1284 m
+942 727 l
+1499 727 l
+1499 557 l
+942 557 l
+942 0 l
+774 0 l
+774 557 l
+217 557 l
+217 727 l
+774 727 l
+774 1284 l
+942 1284 l
+
+ce} _d
+/comma{651 0 158 -238 451 254 sc
+240 254 m
+451 254 l
+451 82 l
+287 -238 l
+158 -238 l
+240 82 l
+240 254 l
+
+ce} _d
+/zero{1303 0 135 -29 1167 1520 sc
+651 1360 m
+547 1360 469 1309 416 1206 c
+364 1104 338 950 338 745 c
+338 540 364 387 416 284 c
+469 182 547 131 651 131 c
+756 131 834 182 886 284 c
+939 387 965 540 965 745 c
+965 950 939 1104 886 1206 c
+834 1309 756 1360 651 1360 c
+
+651 1520 m
+818 1520 946 1454 1034 1321 c
+1123 1189 1167 997 1167 745 c
+1167 494 1123 302 1034 169 c
+946 37 818 -29 651 -29 c
+484 -29 356 37 267 169 c
+179 302 135 494 135 745 c
+135 997 179 1189 267 1321 c
+356 1454 484 1520 651 1520 c
+
+ce} _d
+/one{1303 0 225 0 1114 1493 sc
+254 170 m
+584 170 l
+584 1309 l
+225 1237 l
+225 1421 l
+582 1493 l
+784 1493 l
+784 170 l
+1114 170 l
+1114 0 l
+254 0 l
+254 170 l
+
+ce} _d
+/two{1303 0 150 0 1098 1520 sc
+393 170 m
+1098 170 l
+1098 0 l
+150 0 l
+150 170 l
+227 249 331 356 463 489 c
+596 623 679 709 713 748 c
+778 821 823 882 848 932 c
+874 983 887 1032 887 1081 c
+887 1160 859 1225 803 1275 c
+748 1325 675 1350 586 1350 c
+523 1350 456 1339 385 1317 c
+315 1295 240 1262 160 1217 c
+160 1421 l
+241 1454 317 1478 388 1495 c
+459 1512 523 1520 582 1520 c
+737 1520 860 1481 952 1404 c
+1044 1327 1090 1223 1090 1094 c
+1090 1033 1078 974 1055 919 c
+1032 864 991 800 930 725 c
+913 706 860 650 771 557 c
+682 465 556 336 393 170 c
+
+ce} _d
+/three{1303 0 156 -29 1139 1520 sc
+831 805 m
+928 784 1003 741 1057 676 c
+1112 611 1139 530 1139 434 c
+1139 287 1088 173 987 92 c
+886 11 742 -29 555 -29 c
+492 -29 428 -23 361 -10 c
+295 2 227 20 156 45 c
+156 240 l
+212 207 273 183 340 166 c
+407 149 476 141 549 141 c
+676 141 772 166 838 216 c
+905 266 938 339 938 434 c
+938 522 907 591 845 640 c
+784 690 698 715 588 715 c
+414 715 l
+414 881 l
+596 881 l
+695 881 771 901 824 940 c
+877 980 903 1037 903 1112 c
+903 1189 876 1247 821 1288 c
+767 1329 689 1350 588 1350 c
+533 1350 473 1344 410 1332 c
+347 1320 277 1301 201 1276 c
+201 1456 l
+278 1477 349 1493 416 1504 c
+483 1515 547 1520 606 1520 c
+759 1520 881 1485 970 1415 c
+1059 1346 1104 1252 1104 1133 c
+1104 1050 1080 980 1033 923 c
+986 866 918 827 831 805 c
+
+ce} _d
+/four{1303 0 100 0 1188 1493 sc
+774 1317 m
+264 520 l
+774 520 l
+774 1317 l
+
+721 1493 m
+975 1493 l
+975 520 l
+1188 520 l
+1188 352 l
+975 352 l
+975 0 l
+774 0 l
+774 352 l
+100 352 l
+100 547 l
+721 1493 l
+
+ce} _d
+/five{1303 0 158 -29 1124 1493 sc
+221 1493 m
+1014 1493 l
+1014 1323 l
+406 1323 l
+406 957 l
+435 967 465 974 494 979 c
+523 984 553 987 582 987 c
+749 987 881 941 978 850 c
+1075 759 1124 635 1124 479 c
+1124 318 1074 193 974 104 c
+874 15 733 -29 551 -29 c
+488 -29 424 -24 359 -13 c
+294 -2 227 14 158 35 c
+158 238 l
+218 205 280 181 344 165 c
+408 149 476 141 547 141 c
+662 141 754 171 821 232 c
+888 293 922 375 922 479 c
+922 583 888 665 821 726 c
+754 787 662 817 547 817 c
+493 817 439 811 385 799 c
+332 787 277 768 221 743 c
+221 1493 l
+
+ce} _d
+/minus{1716 0 217 557 1499 727 sc
+217 727 m
+1499 727 l
+1499 557 l
+217 557 l
+217 727 l
+
+ce} _d
+/equal{1716 0 217 352 1499 930 sc
+217 930 m
+1499 930 l
+1499 762 l
+217 762 l
+217 930 l
+
+217 522 m
+1499 522 l
+1499 352 l
+217 352 l
+217 522 l
+
+ce} _d
+end readonly def
+
+/BuildGlyph {
+ exch begin
+ CharStrings exch
+ 2 copy known not {pop /.notdef} if
+ true 3 1 roll get exec
+ end
+} _d
+
+/BuildChar {
+ 1 index /Encoding get exch get
+ 1 index /BuildGlyph get exec
+} _d
+
+FontName currentdict end definefont pop
+%!PS-Adobe-3.0 Resource-Font
+%%Creator: Converted from TrueType to Type 3 by Matplotlib.
+10 dict begin
+/FontName /DejaVuSans-Oblique def
+/PaintType 0 def
+/FontMatrix [0.00048828125 0 0 0.00048828125 0 0] def
+/FontBBox [-2080 -717 3398 2187] def
+/FontType 3 def
+/Encoding [/h /a /f /w] def
+/CharStrings 5 dict dup begin
+/.notdef 0 def
+/h{1298 0 72 0 1159 1556 sc
+1141 676 m
+1010 0 l
+825 0 l
+956 669 l
+962 700 967 728 970 752 c
+973 776 975 795 975 809 c
+975 865 957 909 922 940 c
+887 971 837 987 774 987 c
+675 987 590 954 517 887 c
+445 820 398 732 377 621 c
+256 0 l
+72 0 l
+375 1556 l
+559 1556 l
+440 944 l
+487 1007 546 1056 619 1092 c
+692 1129 768 1147 848 1147 c
+947 1147 1023 1120 1077 1067 c
+1132 1014 1159 939 1159 842 c
+1159 818 1157 792 1154 765 c
+1151 738 1147 708 1141 676 c
+
+ce} _d
+/a{1255 0 84 -29 1120 1147 sc
+1100 639 m
+975 0 l
+791 0 l
+825 170 l
+771 103 709 53 640 20 c
+571 -13 495 -29 410 -29 c
+315 -29 236 0 175 58 c
+114 117 84 192 84 283 c
+84 414 136 517 240 593 c
+345 669 489 707 672 707 c
+928 707 l
+938 756 l
+939 761 940 767 941 773 c
+942 780 942 790 942 803 c
+942 862 918 908 869 941 c
+821 974 753 991 666 991 c
+606 991 544 983 481 968 c
+418 953 354 930 287 899 c
+319 1069 l
+388 1095 456 1114 522 1127 c
+589 1140 653 1147 715 1147 c
+847 1147 947 1118 1016 1061 c
+1085 1004 1120 920 1120 811 c
+1120 789 1118 763 1115 733 c
+1112 704 1107 672 1100 639 c
+
+901 563 m
+717 563 l
+566 563 455 543 382 502 c
+310 462 274 400 274 315 c
+274 256 292 210 329 177 c
+366 144 418 127 483 127 c
+583 127 670 163 745 234 c
+820 306 869 402 893 522 c
+901 563 l
+
+ce} _d
+/f{721 0 139 0 979 1556 sc
+979 1556 m
+950 1403 l
+774 1403 l
+707 1403 659 1390 628 1363 c
+598 1337 576 1289 561 1219 c
+541 1120 l
+844 1120 l
+817 977 l
+514 977 l
+324 0 l
+139 0 l
+330 977 l
+154 977 l
+180 1120 l
+356 1120 l
+371 1198 l
+396 1330 441 1423 504 1476 c
+568 1529 668 1556 805 1556 c
+979 1556 l
+
+ce} _d
+/w{1675 0 174 0 1677 1120 sc
+174 1120 m
+356 1120 l
+403 219 l
+821 1120 l
+1034 1120 l
+1096 219 l
+1493 1120 l
+1677 1120 l
+1165 0 l
+950 0 l
+895 928 l
+467 0 l
+250 0 l
+174 1120 l
+
+ce} _d
+end readonly def
+
+/BuildGlyph {
+ exch begin
+ CharStrings exch
+ 2 copy known not {pop /.notdef} if
+ true 3 1 roll get exec
+ end
+} _d
+
+/BuildChar {
+ 1 index /Encoding get exch get
+ 1 index /BuildGlyph get exec
+} _d
+
+FontName currentdict end definefont pop
+end
+%%EndProlog
+mpldict begin
+0 0 translate
+0 0 576 151.2 rectclip
+gsave
+0 0 m
+576 0 l
+576 151.2 l
+0 151.2 l
+cl
+1 setgray
+fill
+grestore
+gsave
+30.19 35.608 m
+147.042758 35.608 l
+147.042758 133.336 l
+30.19 133.336 l
+cl
+1 setgray
+fill
+grestore
+0.8 setlinewidth
+1 setlinejoin
+0 setlinecap
+[] 0 setdash
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+35.3952 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+32.2155 21.0143 translate
+0 rotate
+0 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+62.0058 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+58.8261 21.0143 translate
+0 rotate
+0 0 m /one glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+88.6164 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+85.4367 21.0143 translate
+0 rotate
+0 0 m /two glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+115.227 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+112.047 21.0143 translate
+0 rotate
+0 0 m /three glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+141.838 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+138.658 21.0143 translate
+0 rotate
+0 0 m /four glyphshow
+grestore
+gsave
+83.1164 7.01425 translate
+0 rotate
+/DejaVuSans-Oblique 10.0 selectfont
+0 0.40625 moveto
+/h glyphshow
+/DejaVuSans-Oblique 7.0 selectfont
+6.33789 -1.23438 moveto
+/a glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+30.19 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+16.8306 31.8111 translate
+0 rotate
+0 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+30.19 76.7326 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+16.8306 72.9357 translate
+0 rotate
+0 0 m /two glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+30.19 117.857 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+16.8306 114.06 translate
+0 rotate
+0 0 m /four glyphshow
+grestore
+gsave
+10.7525 82.472 translate
+90 rotate
+/DejaVuSans-Oblique 10.0 selectfont
+0 0.40625 moveto
+/f glyphshow
+grestore
+1.5 setlinewidth
+2 setlinecap
+0.122 0.467 0.706 setrgbcolor
+gsave
+30.19 35.608 116.853 97.728 rectclip
+35.501489 128.682286 m
+35.820497 100.423408 l
+36.245842 86.499386 l
+36.777522 76.927071 l
+37.415539 69.616899 l
+38.159892 63.742552 l
+39.010581 58.883767 l
+39.967606 54.794431 l
+40.924631 51.626203 l
+41.987992 48.831159 l
+43.157689 46.376659 l
+44.433723 44.233251 l
+45.709756 42.503805 l
+47.092126 40.98587 l
+48.580831 39.672821 l
+50.175873 38.55727 l
+51.877251 37.631656 l
+53.791301 36.851556 l
+55.811687 36.270061 l
+58.044746 35.861268 l
+60.490476 35.642659 l
+63.148879 35.626445 l
+66.12629 35.831695 l
+69.42271 36.283691 l
+73.144474 37.025236 l
+77.291582 38.086477 l
+81.864035 39.489768 l
+86.968169 41.29087 l
+92.710319 43.557194 l
+99.090486 46.316945 l
+106.321342 49.693269 l
+114.402887 53.719165 l
+123.441457 58.47611 l
+133.543388 64.048578 l
+141.731269 68.72786 l
+141.731269 68.72786 l
+stroke
+grestore
+0.8 setlinewidth
+0 setlinejoin
+0 setgray
+gsave
+30.19 35.608 m
+30.19 133.336 l
+stroke
+grestore
+gsave
+147.042758 35.608 m
+147.042758 133.336 l
+stroke
+grestore
+gsave
+30.19 35.608 m
+147.042758 35.608 l
+stroke
+grestore
+gsave
+30.19 133.336 m
+147.042758 133.336 l
+stroke
+grestore
+gsave
+59.1164 139.336 translate
+0 rotate
+/DejaVuSans 12.0 selectfont
+0 0.890625 moveto
+/parenleft glyphshow
+4.68164 0.890625 moveto
+/a glyphshow
+12.0352 0.890625 moveto
+/parenright glyphshow
+16.7168 0.890625 moveto
+/space glyphshow
+/DejaVuSans-Oblique 12.0 selectfont
+20.5312 0.890625 moveto
+/w glyphshow
+/DejaVuSans-Oblique 8.399999999999999 selectfont
+30.3457 -1.07812 moveto
+/a glyphshow
+/DejaVuSans 12.0 selectfont
+38.1592 0.890625 moveto
+/equal glyphshow
+50.5518 0.890625 moveto
+/one glyphshow
+grestore
+gsave
+169.99 35.608 m
+286.842758 35.608 l
+286.842758 133.336 l
+169.99 133.336 l
+cl
+1 setgray
+fill
+grestore
+1 setlinejoin
+0 setlinecap
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+175.195 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+172.015 21.0143 translate
+0 rotate
+0 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+201.806 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+198.626 21.0143 translate
+0 rotate
+0 0 m /one glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+228.416 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+225.237 21.0143 translate
+0 rotate
+0 0 m /two glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+255.027 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+251.847 21.0143 translate
+0 rotate
+0 0 m /three glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+281.638 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+278.458 21.0143 translate
+0 rotate
+0 0 m /four glyphshow
+grestore
+gsave
+221.916 7.34238 translate
+0 rotate
+/DejaVuSans-Oblique 10.0 selectfont
+0 0.53125 moveto
+/w glyphshow
+/DejaVuSans-Oblique 7.0 selectfont
+8.17871 -1.10938 moveto
+/a glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+169.99 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+156.631 31.8111 translate
+0 rotate
+0 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+169.99 76.7326 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+156.631 72.9357 translate
+0 rotate
+0 0 m /two glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+169.99 117.857 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+156.631 114.06 translate
+0 rotate
+0 0 m /four glyphshow
+grestore
+1.5 setlinewidth
+2 setlinecap
+0.122 0.467 0.706 setrgbcolor
+gsave
+169.99 35.608 116.853 97.728 rectclip
+175.301489 128.682286 m
+175.620497 100.423408 l
+176.045842 86.499386 l
+176.577522 76.927071 l
+177.215539 69.616899 l
+177.959892 63.742552 l
+178.810581 58.883767 l
+179.767606 54.794431 l
+180.724631 51.626203 l
+181.787992 48.831159 l
+182.957689 46.376659 l
+184.233723 44.233251 l
+185.509756 42.503805 l
+186.892126 40.98587 l
+188.380831 39.672821 l
+189.975873 38.55727 l
+191.677251 37.631656 l
+193.591301 36.851556 l
+195.611687 36.270061 l
+197.844746 35.861268 l
+200.290476 35.642659 l
+202.948879 35.626445 l
+205.92629 35.831695 l
+209.22271 36.283691 l
+212.944474 37.025236 l
+217.091582 38.086477 l
+221.664035 39.489768 l
+226.768169 41.29087 l
+232.510319 43.557194 l
+238.890486 46.316945 l
+246.121342 49.693269 l
+254.202887 53.719165 l
+263.241457 58.47611 l
+273.343388 64.048578 l
+281.531269 68.72786 l
+281.531269 68.72786 l
+stroke
+grestore
+0.8 setlinewidth
+0 setlinejoin
+0 setgray
+gsave
+169.99 35.608 m
+169.99 133.336 l
+stroke
+grestore
+gsave
+286.842758 35.608 m
+286.842758 133.336 l
+stroke
+grestore
+gsave
+169.99 35.608 m
+286.842758 35.608 l
+stroke
+grestore
+gsave
+169.99 133.336 m
+286.842758 133.336 l
+stroke
+grestore
+gsave
+199.916 139.336 translate
+0 rotate
+/DejaVuSans 12.0 selectfont
+0 0.875 moveto
+/parenleft glyphshow
+4.68164 0.875 moveto
+/b glyphshow
+12.2988 0.875 moveto
+/parenright glyphshow
+16.9805 0.875 moveto
+/space glyphshow
+/DejaVuSans-Oblique 12.0 selectfont
+20.7949 0.875 moveto
+/h glyphshow
+/DejaVuSans-Oblique 8.399999999999999 selectfont
+28.4004 -1.09375 moveto
+/a glyphshow
+/DejaVuSans 12.0 selectfont
+36.2139 0.875 moveto
+/equal glyphshow
+48.6064 0.875 moveto
+/one glyphshow
+grestore
+gsave
+309.79 35.608 m
+426.642758 35.608 l
+426.642758 133.336 l
+309.79 133.336 l
+cl
+1 setgray
+fill
+grestore
+1 setlinejoin
+0 setlinecap
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+314.995 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+303.136 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /zero glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /zero glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+341.606 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+329.746 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /one glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /one glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+368.216 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+356.357 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /two glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /two glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+394.827 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+382.968 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /three glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /three glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+421.438 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+409.578 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /four glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /four glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+349.716 7.01425 translate
+0 rotate
+/DejaVuSans 10.0 selectfont
+0 0.40625 moveto
+/parenleft glyphshow
+/DejaVuSans-Oblique 10.0 selectfont
+3.90137 0.40625 moveto
+/w glyphshow
+/DejaVuSans-Oblique 7.0 selectfont
+12.0801 -1.23438 moveto
+/a glyphshow
+/DejaVuSans 10.0 selectfont
+16.6431 0.40625 moveto
+/comma glyphshow
+/DejaVuSans-Oblique 10.0 selectfont
+21.77 0.40625 moveto
+/h glyphshow
+/DejaVuSans-Oblique 7.0 selectfont
+28.1079 -1.23438 moveto
+/a glyphshow
+/DejaVuSans 10.0 selectfont
+32.6709 0.40625 moveto
+/parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+309.79 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+296.431 31.8111 translate
+0 rotate
+0 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+309.79 73.7611 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+296.431 69.9643 translate
+0 rotate
+0 0 m /five glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+309.79 111.914 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+290.071 108.117 translate
+0 rotate
+0 0 m /one glyphshow
+6.3623 0 m /zero glyphshow
+grestore
+1.5 setlinewidth
+2 setlinecap
+0.122 0.467 0.706 setrgbcolor
+gsave
+309.79 35.608 116.853 97.728 rectclip
+315.101489 112.257193 m
+315.420497 91.102423 l
+315.845842 80.529972 l
+316.377522 73.133306 l
+317.015539 67.365211 l
+317.759892 62.616783 l
+318.610581 58.581223 l
+319.567606 55.081714 l
+320.630967 52.007683 l
+321.800664 49.28636 l
+323.076698 46.86841 l
+324.459067 44.719971 l
+325.947773 42.817937 l
+327.542815 41.147003 l
+329.244192 39.697739 l
+331.051906 38.465279 l
+332.85962 37.497917 l
+334.77367 36.720989 l
+336.794057 36.141824 l
+338.920779 35.769025 l
+341.153837 35.612427 l
+343.386896 35.674918 l
+345.72629 35.956985 l
+348.172021 36.472612 l
+350.724088 37.236584 l
+353.382491 38.264504 l
+356.14723 39.572799 l
+359.018305 41.178729 l
+361.995716 43.100384 l
+365.079463 45.356682 l
+368.269547 47.967366 l
+371.565966 50.953003 l
+374.968722 54.334973 l
+378.477814 58.13547 l
+382.093242 62.377493 l
+385.815006 67.084843 l
+389.643106 72.282118 l
+393.577542 77.994708 l
+397.618315 84.248791 l
+401.871759 91.251612 l
+406.23154 98.872136 l
+410.697657 107.139431 l
+415.27011 116.083359 l
+419.948899 125.734573 l
+421.331269 128.682286 l
+421.331269 128.682286 l
+stroke
+grestore
+0.8 setlinewidth
+0 setlinejoin
+0 setgray
+gsave
+309.79 35.608 m
+309.79 133.336 l
+stroke
+grestore
+gsave
+426.642758 35.608 m
+426.642758 133.336 l
+stroke
+grestore
+gsave
+309.79 35.608 m
+426.642758 35.608 l
+stroke
+grestore
+gsave
+309.79 133.336 m
+426.642758 133.336 l
+stroke
+grestore
+gsave
+336.716 139.336 translate
+0 rotate
+/DejaVuSans 12.0 selectfont
+0 0.875 moveto
+/parenleft glyphshow
+4.68164 0.875 moveto
+/c glyphshow
+11.2793 0.875 moveto
+/parenright glyphshow
+15.9609 0.875 moveto
+/space glyphshow
+/DejaVuSans-Oblique 12.0 selectfont
+19.7754 0.875 moveto
+/h glyphshow
+/DejaVuSans-Oblique 8.399999999999999 selectfont
+27.3809 -1.09375 moveto
+/a glyphshow
+/DejaVuSans 12.0 selectfont
+35.1943 0.875 moveto
+/equal glyphshow
+/DejaVuSans-Oblique 12.0 selectfont
+47.5869 0.875 moveto
+/w glyphshow
+/DejaVuSans-Oblique 8.399999999999999 selectfont
+57.4014 -1.09375 moveto
+/a glyphshow
+grestore
+gsave
+449.59 35.608 m
+566.442758 35.608 l
+566.442758 133.336 l
+449.59 133.336 l
+cl
+1 setgray
+fill
+grestore
+1 setlinejoin
+0 setlinecap
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+454.795 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+442.936 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /zero glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /four glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+481.406 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+469.546 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /one glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /three glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+508.016 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+496.157 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /two glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /two glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+534.627 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+522.768 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /three glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /one glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+561.238 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+549.378 21.0143 translate
+0 rotate
+0 0 m /parenleft glyphshow
+3.90137 0 m /four glyphshow
+10.2637 0 m /comma glyphshow
+13.4424 0 m /zero glyphshow
+19.8047 0 m /parenright glyphshow
+grestore
+gsave
+489.516 7.01425 translate
+0 rotate
+/DejaVuSans 10.0 selectfont
+0 0.40625 moveto
+/parenleft glyphshow
+/DejaVuSans-Oblique 10.0 selectfont
+3.90137 0.40625 moveto
+/w glyphshow
+/DejaVuSans-Oblique 7.0 selectfont
+12.0801 -1.23438 moveto
+/a glyphshow
+/DejaVuSans 10.0 selectfont
+16.6431 0.40625 moveto
+/comma glyphshow
+/DejaVuSans-Oblique 10.0 selectfont
+21.77 0.40625 moveto
+/h glyphshow
+/DejaVuSans-Oblique 7.0 selectfont
+28.1079 -1.23438 moveto
+/a glyphshow
+/DejaVuSans 10.0 selectfont
+32.6709 0.40625 moveto
+/parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+449.59 35.608 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+436.231 31.8111 translate
+0 rotate
+0 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+449.59 65.126 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+436.231 61.3292 translate
+0 rotate
+0 0 m /one glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+449.59 94.6441 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+436.231 90.8472 translate
+0 rotate
+0 0 m /two glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+449.59 124.162 o
+grestore
+/DejaVuSans 10.000 selectfont
+gsave
+
+436.231 120.365 translate
+0 rotate
+0 0 m /three glyphshow
+grestore
+1.5 setlinewidth
+2 setlinecap
+0.122 0.467 0.706 setrgbcolor
+gsave
+449.59 35.608 116.853 97.728 rectclip
+454.901489 128.682286 m
+455.220497 89.258677 l
+455.645842 70.781647 l
+456.177522 58.909011 l
+456.709203 51.738971 l
+457.34722 46.140007 l
+457.985236 42.41327 l
+458.623253 39.858708 l
+459.26127 38.102899 l
+459.899286 36.922949 l
+460.537303 36.175092 l
+461.17532 35.761173 l
+461.813336 35.611182 l
+462.451353 35.673435 l
+463.195706 35.962465 l
+464.152731 36.605266 l
+465.322428 37.706768 l
+466.704798 39.3341 l
+468.512512 41.822513 l
+471.064579 45.74333 l
+482.655215 64.033268 l
+485.632626 68.102015 l
+488.397365 71.507927 l
+490.949432 74.302607 l
+493.288827 76.551544 l
+495.521885 78.407326 l
+497.648607 79.902672 l
+499.77533 81.126768 l
+501.795716 82.034392 l
+503.709766 82.662201 l
+505.623816 83.062505 l
+507.537866 83.23425 l
+509.451916 83.176989 l
+511.365966 82.890871 l
+513.280016 82.376644 l
+515.194067 81.635676 l
+517.214453 80.609802 l
+519.234839 79.336795 l
+521.361561 77.734467 l
+523.59462 75.769266 l
+525.934014 73.409761 l
+528.379745 70.628465 l
+531.038148 67.2635 l
+533.909223 63.267048 l
+537.205643 58.28748 l
+541.671759 51.098786 l
+546.882229 42.76865 l
+549.115287 39.60871 l
+550.710329 37.706768 l
+551.986363 36.520974 l
+552.943388 35.908683 l
+553.794077 35.631733 l
+554.432093 35.635345 l
+555.07011 35.866813 l
+555.708127 36.38313 l
+556.346143 37.262322 l
+556.98416 38.615259 l
+557.622177 40.607152 l
+558.260193 43.500109 l
+558.791874 46.916422 l
+559.323555 51.738971 l
+559.855235 58.909011 l
+560.28058 67.798469 l
+560.599588 78.283626 l
+560.918596 97.252375 l
+561.131269 128.682286 l
+561.131269 128.682286 l
+stroke
+grestore
+0 setlinecap
+[1.5 2.475] 0 setdash
+0.839 0.153 0.157 setrgbcolor
+gsave
+449.59 35.608 116.853 97.728 rectclip
+481.405766 62.215188 m
+534.626992 62.215188 l
+stroke
+grestore
+1 setlinewidth
+0 setlinejoin
+[] 0 setdash
+0 setgray
+gsave
+449.59 35.608 116.853 97.728 rectclip
+/o {
+gsave
+newpath
+translate
+1.0 setlinewidth
+0 setlinejoin
+
+0 setlinecap
+
+-3.5 -3.5 m
+3.5 -3.5 l
+3.5 3.5 l
+-3.5 3.5 l
+cl
+
+gsave
+0.839 0.153 0.157 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+481.406 62.2152 o
+534.627 62.2152 o
+grestore
+1 setlinejoin
+gsave
+449.59 35.608 116.853 97.728 rectclip
+/o {
+gsave
+newpath
+translate
+1.0 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 -0.75 m
+0.198902 -0.75 0.389685 -0.670975 0.53033 -0.53033 c
+0.670975 -0.389685 0.75 -0.198902 0.75 0 c
+0.75 0.198902 0.670975 0.389685 0.53033 0.53033 c
+0.389685 0.670975 0.198902 0.75 0 0.75 c
+-0.198902 0.75 -0.389685 0.670975 -0.53033 0.53033 c
+-0.670975 0.389685 -0.75 0.198902 -0.75 0 c
+-0.75 -0.198902 -0.670975 -0.389685 -0.53033 -0.53033 c
+-0.389685 -0.670975 -0.198902 -0.75 0 -0.75 c
+cl
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+481.406 62.2152 o
+534.627 62.2152 o
+grestore
+gsave
+449.59 35.608 116.853 97.728 rectclip
+/o {
+gsave
+newpath
+translate
+1.0 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 -3.5 m
+0.928211 -3.5 1.81853 -3.131218 2.474874 -2.474874 c
+3.131218 -1.81853 3.5 -0.928211 3.5 0 c
+3.5 0.928211 3.131218 1.81853 2.474874 2.474874 c
+1.81853 3.131218 0.928211 3.5 0 3.5 c
+-0.928211 3.5 -1.81853 3.131218 -2.474874 2.474874 c
+-3.131218 1.81853 -3.5 0.928211 -3.5 0 c
+-3.5 -0.928211 -3.131218 -1.81853 -2.474874 -2.474874 c
+-1.81853 -3.131218 -0.928211 -3.5 0 -3.5 c
+cl
+
+gsave
+0.839 0.153 0.157 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+508.016 83.2414 o
+grestore
+gsave
+449.59 35.608 116.853 97.728 rectclip
+/o {
+gsave
+newpath
+translate
+1.0 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 -0.75 m
+0.198902 -0.75 0.389685 -0.670975 0.53033 -0.53033 c
+0.670975 -0.389685 0.75 -0.198902 0.75 0 c
+0.75 0.198902 0.670975 0.389685 0.53033 0.53033 c
+0.389685 0.670975 0.198902 0.75 0 0.75 c
+-0.198902 0.75 -0.389685 0.670975 -0.53033 0.53033 c
+-0.670975 0.389685 -0.75 0.198902 -0.75 0 c
+-0.75 -0.198902 -0.670975 -0.389685 -0.53033 -0.53033 c
+-0.389685 -0.670975 -0.198902 -0.75 0 -0.75 c
+cl
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+508.016 83.2414 o
+grestore
+0.8 setlinewidth
+0 setlinejoin
+2 setlinecap
+gsave
+449.59 35.608 m
+449.59 133.336 l
+stroke
+grestore
+gsave
+566.442758 35.608 m
+566.442758 133.336 l
+stroke
+grestore
+gsave
+449.59 35.608 m
+566.442758 35.608 l
+stroke
+grestore
+gsave
+449.59 133.336 m
+566.442758 133.336 l
+stroke
+grestore
+gsave
+457.516 139.336 translate
+0 rotate
+/DejaVuSans 12.0 selectfont
+0 0.875 moveto
+/parenleft glyphshow
+4.68164 0.875 moveto
+/d glyphshow
+12.2988 0.875 moveto
+/parenright glyphshow
+16.9805 0.875 moveto
+/space glyphshow
+/DejaVuSans-Oblique 12.0 selectfont
+20.7949 0.875 moveto
+/h glyphshow
+/DejaVuSans-Oblique 8.399999999999999 selectfont
+28.4004 -1.09375 moveto
+/a glyphshow
+/DejaVuSans 12.0 selectfont
+36.2139 0.875 moveto
+/equal glyphshow
+50.9443 0.875 moveto
+/minus glyphshow
+/DejaVuSans-Oblique 12.0 selectfont
+63.3369 0.875 moveto
+/w glyphshow
+/DejaVuSans-Oblique 8.399999999999999 selectfont
+73.1514 -1.09375 moveto
+/a glyphshow
+/DejaVuSans 12.0 selectfont
+80.9648 0.875 moveto
+/plus glyphshow
+93.3574 0.875 moveto
+/four glyphshow
+grestore
+
+end
+showpage
